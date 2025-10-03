@@ -1,5 +1,7 @@
 FROM node
 
+MAINTAINER Gian Uberto Lauri
+
 RUN mkdir /usr/src/app
 
 WORKDIR /usr/src/app
